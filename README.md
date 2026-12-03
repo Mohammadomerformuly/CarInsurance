@@ -1,6 +1,6 @@
 # Car Insurance — ASP.NET MVC Entity Framework Assignment Part 3
 
-A standalone ASP.NET Core MVC application for Fariha Ahrar, built from the course's CarInsurance/Insuree specification. Entity Framework Core stores insurees and calculated monthly quotes in SQLite. No existing Parts 1–2 project is required.
+A standalone ASP.NET Core MVC application for Mohammad Omer Formuly, built from the course's CarInsurance/Insuree specification. Entity Framework Core stores insurees and calculated monthly quotes in SQLite. No existing Parts 1–2 project is required.
 
 ## Run
 
@@ -42,3 +42,7 @@ This is a local coursework demonstration. Admin and CRUD routes do not implement
 ## Reference
 
 [Microsoft Learn: Get started with EF Core in an ASP.NET MVC web app](https://learn.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro) — MVC/DbContext setup and automatic database creation. Quote rules come from the course assignment.
+
+## Project origin
+
+Reused from the completed [Fariha729/CarInsurance](https://github.com/Fariha729/CarInsurance) project. This fork preserves the working source and tests for Mohammad Omer Formuly’s submission.
